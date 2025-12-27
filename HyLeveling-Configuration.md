@@ -47,6 +47,12 @@ database:
 - **Description:** Maximum number of database connections in the connection pool.  
 - **Default:** `10`  
 
+## Migration Notes
+
+- Switching between database types (H2, MySQL, MariaDB, PostgreSQL) does **not** support automatic data migration.
+- HyLeveling will treat the new database as empty unless data is manually transferred.
+- Always back up your existing database before modifying JDBC settings.
+
 ---
 
 ## Leveling Formula
