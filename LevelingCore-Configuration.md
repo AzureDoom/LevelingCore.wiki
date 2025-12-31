@@ -1,12 +1,12 @@
 ## Database Configuration
 
-The `database` section controls how HyLeveling stores player data such as UUID and experience.
+The `database` section controls how LevelingCore stores player data such as UUID and experience.
 
 ### Supported JDBC URLs
 
 | Database | Example JDBC URL |
 |---|---|
-| **H2 (file)** | `jdbc:h2:file:./hyleveling/hyleveling;MODE=PostgreSQL` |
+| **H2 (file)** | `jdbc:h2:file:./data/plugins/levelingcore/levelingcore;MODE=PostgreSQL` |
 | **MySQL** | `jdbc:mysql://host:port/dbname` |
 | **MariaDB** | `jdbc:mariadb://host:port/dbname` |
 | **PostgreSQL** | `jdbc:postgresql://host:port/dbname` |
@@ -19,7 +19,7 @@ The `database` section controls how HyLeveling stores player data such as UUID a
 
 ```yaml
 database:
-  jdbcUrl: "jdbc:h2:file:./hyleveling/hyleveling;MODE=PostgreSQL"
+  jdbcUrl: "jdbc:h2:file:./data/plugins/levelingcore/levelingcore;MODE=PostgreSQL"
   username: ""
   password: ""
   maxPoolSize: 10
@@ -50,7 +50,7 @@ database:
 ## Migration Notes
 
 - Switching between database types (H2, MySQL, MariaDB, PostgreSQL) does **not** support automatic data migration.
-- HyLeveling will treat the new database as empty unless data is manually transferred.
+- LevelingCore will treat the new database as empty unless data is manually transferred.
 - Always back up your existing database before modifying JDBC settings.
 
 ---
@@ -92,6 +92,7 @@ formula:
 exponential:
   baseXp: 100.0
   exponent: 1.7
+  maxLevel: 100000
 ```
 
 **Formula**
@@ -106,6 +107,7 @@ XP(level) = baseXp * (level - 1) ^ exponent
 ```yaml
 linear:
   xpPerLevel: 100
+  maxLevel: 100000
 ```
 
 **Formula**
