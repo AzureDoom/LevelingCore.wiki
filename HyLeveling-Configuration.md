@@ -7,9 +7,9 @@ The `database` section controls how HyLeveling stores player data such as UUID a
 | Database | Example JDBC URL |
 |---|---|
 | **H2 (file)** | `jdbc:h2:file:./hyleveling/hyleveling;MODE=PostgreSQL` |
-| **MySQL** | `jdbc:mysql://host:3306/dbname` |
-| **MariaDB** | `jdbc:mariadb://host:3307/dbname` |
-| **PostgreSQL** | `jdbc:postgresql://host:5432/dbname` |
+| **MySQL** | `jdbc:mysql://host:port/dbname` |
+| **MariaDB** | `jdbc:mariadb://host:port/dbname` |
+| **PostgreSQL** | `jdbc:postgresql://host:port/dbname` |
 
 **Notes**
 - H2 typically uses an empty username and password unless explicitly configured.
