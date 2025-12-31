@@ -1,1 +1,1 @@
-Welcome to the HyLeveling wiki!
+Welcome to the LevelingCore wiki!
