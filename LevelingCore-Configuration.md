@@ -13,12 +13,12 @@ The `database` section controls how LevelingCore stores player data such as UUID
 
 ### Supported JDBC URLs
 
-| Database | Example JDBC URL |
-|---|---|
+| Database | Example JDBC URLs |
+|---------|------------------|
 | **H2 (file)** | `jdbc:h2:file:./data/plugins/levelingcore/levelingcore;MODE=PostgreSQL` |
-| **MySQL** | `jdbc:mysql://host:port/dbname` |
-| **MariaDB** | `jdbc:mariadb://host:port/dbname` |
-| **PostgreSQL** | `jdbc:postgresql://host:port/dbname` |
+| **MySQL** | `jdbc:mysql://host:port/dbname`<br>`jdbc:mysql://host:port/dbname?user=dbuser&password=dbpass` |
+| **MariaDB** | `jdbc:mariadb://host:port/dbname`<br>`jdbc:mariadb://host:port/dbname?user=dbuser&password=dbpass` |
+| **PostgreSQL** | `jdbc:postgresql://host:port/dbname`<br>`jdbc:postgresql://host:port/dbname?user=dbuser&password=dbpass` |
 
 **Notes**
 - H2 typically uses an empty username and password unless explicitly configured.
@@ -37,19 +37,29 @@ database:
 ### Options
 
 #### `jdbcUrl`
+
 - **Type:** String  
-- **Description:** JDBC connection string used to establish a database connection for storing plugin data. MySQL, MariaDB, and PostgreSQL require valid database credentials and a pre-existing database.
+- **Description:**  
+  JDBC connection string for the database used to store plugin data.  
+  Supports **H2**, **MySQL**, **MariaDB**, and **PostgreSQL**.
+
+  External databases require a pre-existing database and valid credentials.  
+  Credentials may be provided via dedicated configuration fields or JDBC URL query parameters.
+
+  **PostgreSQL:**  
+  Do **not** use `user:password@host` syntax.  
+  Use dedicated credentials or `?user=...&password=...`.
 - **Default:** H2 file database in the plugin data directory.
 
 #### `username`
 - **Type:** String  
-- **Description:** Database username.  
-- **Required:** Yes for MySQL, MariaDB, and PostgreSQL.
+- **Description:** Database username used for authentication.  
+- **Required:** Yes for MySQL, MariaDB, and PostgreSQL unless credentials are provided in the JDBC URL.
 
 #### `password`
 - **Type:** String  
-- **Description:** Database password.  
-- **Required:** Yes for MySQL, MariaDB, and PostgreSQL.
+- **Description:** Database password used for authentication.  
+- **Required:** Yes for MySQL, MariaDB, and PostgreSQL unless credentials are provided in the JDBC URL.
 
 #### `maxPoolSize`
 - **Type:** Integer  
