@@ -38,7 +38,7 @@ database:
 
 #### `jdbcUrl`
 - **Type:** String  
-- **Description:** JDBC connection string used to connect to the database.  
+- **Description:** JDBC connection string used to establish a database connection for storing plugin data. MySQL, MariaDB, and PostgreSQL require valid database credentials and a pre-existing database.
 - **Default:** H2 file database in the plugin data directory.
 
 #### `username`
