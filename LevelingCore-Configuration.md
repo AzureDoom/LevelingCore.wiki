@@ -1,4 +1,4 @@
-## Configuration File Location
+# Configuration File Location
 
 LevelingCore’s configuration file is stored in the following location: `/data/plugins/levelingcore/levelingcore.yml`
 
@@ -7,7 +7,7 @@ LevelingCore’s configuration file is stored in the following location: `/data/
 - LevelingCore will only read configuration values from `levelingcore.yml` in the path above.
 - Always stop the server before editing the configuration file to avoid data loss or partial writes.
 
-## Database Configuration
+# Database Configuration
 
 The `database` section controls how LevelingCore stores player data such as UUID and experience.
 
@@ -64,7 +64,7 @@ database:
 
 ---
 
-## Leveling Formula
+# Leveling Formula
 
 The `formula` section defines how much XP is required to reach each level.
 
