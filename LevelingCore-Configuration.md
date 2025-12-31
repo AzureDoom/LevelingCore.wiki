@@ -45,10 +45,6 @@ database:
 
   External databases require a pre-existing database and valid credentials.  
   Credentials may be provided via dedicated configuration fields or JDBC URL query parameters.
-
-  **PostgreSQL:**  
-  Do **not** use `user:password@host` syntax.  
-  Use dedicated credentials or `?user=...&password=...`.
 - **Default:** H2 file database in the plugin data directory.
 
 #### `username`
