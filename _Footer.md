@@ -1,5 +1,3 @@
----
-
 ### Hosting Partner
 
 Looking for a reliable server to run **LevelingCore** and other Hytale mods?
