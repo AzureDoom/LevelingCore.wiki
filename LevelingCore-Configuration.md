@@ -1,6 +1,6 @@
 # Configuration File Location
 
-LevelingCore’s configuration file is stored in the following location: `/data/config/levelingcore/levelingcore.yml`
+LevelingCore’s configuration file is stored in the following location: `/mods/levelingcore_LevelingCore/data/config/levelingcore.yml`
 
 ### Important Notes
 
