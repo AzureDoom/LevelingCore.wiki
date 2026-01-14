@@ -1,8 +1,4 @@
-# Installation Guide
-
 This guide explains how to install the mod for both **dedicated servers** and **singleplayer** environments.
-
----
 
 ## Server Installation
 
@@ -16,8 +12,6 @@ This guide explains how to install the mod for both **dedicated servers** and **
    - [Internal Configuration](https://github.com/AzureDoom/LevelingCore/wiki/Internal-Configuration) 
    - [In‐game Configuration](https://github.com/AzureDoom/LevelingCore/wiki/In%E2%80%90game-Configuration)
 
----
-
 ## Singleplayer Installation
 
 1. Open the **Hytale Launcher**.
@@ -28,15 +22,11 @@ This guide explains how to install the mod for both **dedicated servers** and **
 5. Place the mod `.jar` file into the `Mods` folder.
 6. Launch Hytale.
 
----
-
 ## Verifying Installation
 
 - Ensure the mod appears in the in-game mod list when using [Better Modlist](https://www.curseforge.com/hytale/mods/better-modlist)
 - Check the game or server logs for any loading errors.
 - Confirm configuration files are generated after the first launch.
-
----
 
 ## Notes
 
