@@ -1,6 +1,6 @@
 This page explains how to include LevelingCore as a dependency in your Hytale plugin using Gradle and the AzureDoom Maven repository.
 
-## Adding the Maven Repository
+# Adding the Maven Repository
 
 LevelingCore is hosted on the AzureDoom Maven repository.
 Add the following repository block to your build.gradle file:
@@ -13,7 +13,7 @@ repositories {
 }
 ```
 
-## Adding LevelingCore as a Dependency
+# Adding LevelingCore as a Dependency
 
 Once the repository is added, include LevelingCore as a dependency:
 
@@ -23,13 +23,13 @@ dependencies {
 }
 ```
 
-## Using the API
+# Using the API
 
 LevelingCore exposes its API through `LevelingCoreApi`.
 
 Because LevelingCore may or may not be started correctly on the server, the API is accessed safely using Optional.
 
-### Accessing the Level Service
+## Accessing the Level Service
 
 To access the level service, call:
 ```java
@@ -38,11 +38,11 @@ LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
 });
 ```
 
-#### Common Usage Examples
+### Common Usage Examples
 
 Below are some common operations you can perform using the LevelService.
 
-##### Getting Player Level and XP
+#### Getting Player Level and XP
 ```java
 UUID playerId = player.getUniqueId();
 
@@ -52,7 +52,7 @@ LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
 });
 ```
 
-##### Adding or Removing XP
+#### Adding or Removing XP
 ```java
 LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
     levelService.addXp(playerId, 250);
@@ -64,7 +64,7 @@ XP changes automatically trigger:
 - XP gain/loss events
 - Level up/down events (if applicable)
 
-##### Setting XP or Level Directly
+#### Setting XP or Level Directly
 ```java
 LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
     levelService.setXp(playerId, 5000);
@@ -73,7 +73,7 @@ LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
 ```
 > ⚠️ Levels are clamped to a minimum of 1.
 
-##### Adding or Removing Levels
+#### Adding or Removing Levels
 ```java
 LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
     levelService.addLevel(playerId, 2);
@@ -83,7 +83,7 @@ LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
 #### Listening to Level & XP Events
 You can register listeners to react to player progression events.
 
-#### Level Up /Down Listeners
+### Level Up /Down Listeners
 ```java
 levelService.registerLevelUpListener((playerId, newLevel) -> {
     // Handle level up
@@ -94,7 +94,7 @@ levelService.registerLevelDownListener((playerId, newLevel) -> {
 });
 ```
 
-#### XP Gain / Loss Listeners
+### XP Gain / Loss Listeners
 ```java
 levelService.registerXpGainListener((playerId, amount) -> {
     // Handle XP gain
@@ -107,6 +107,6 @@ levelService.registerXpLossListener((playerId, amount) -> {
 
 > ⚠️ Listener getter methods are provided for advanced integrations and debugging. Most plugins should only register listeners and should not modify listener lists directly.
 
-## Support
+# Support
 
 If you encounter issues or have feature requests, please open an issue [here](https://github.com/AzureDoom/LevelingCore/issues).
