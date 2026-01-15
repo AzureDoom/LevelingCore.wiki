@@ -80,10 +80,11 @@ LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
     levelService.removeLevel(playerId, 1);
 });
 ```
-#### Listening to Level & XP Events
+
+### Listening to Level & XP Events
 You can register listeners to react to player progression events.
 
-### Level Up /Down Listeners
+#### Level Up /Down Listeners
 ```java
 levelService.registerLevelUpListener((playerId, newLevel) -> {
     // Handle level up
@@ -94,7 +95,7 @@ levelService.registerLevelDownListener((playerId, newLevel) -> {
 });
 ```
 
-### XP Gain / Loss Listeners
+#### XP Gain / Loss Listeners
 ```java
 levelService.registerXpGainListener((playerId, amount) -> {
     // Handle XP gain
