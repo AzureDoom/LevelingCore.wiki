@@ -23,7 +23,18 @@ dependencies {
 }
 ```
 
-Now in your mods/plugins `manifest.json` add `"levelingcore:LevelingCore": "*"` to either `Dependencies` to set as hard or `OptionalDependencies` if you are adding integration! 
+Now in your mods/plugins `manifest.json` add `"levelingcore:LevelingCore": "*"` to either `Dependencies` to set as hard or `OptionalDependencies` if you are adding integration like so:
+
+```json
+{
+    "Dependencies": {
+        "levelingcore:LevelingCore": "*"
+    },
+    "OptionalDependencies": {
+        "levelingcore:LevelingCore": "*"
+    },
+}
+```
 
 # Using the API
 
