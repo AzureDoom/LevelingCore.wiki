@@ -27,12 +27,14 @@ Now in your mods/plugins `manifest.json` add `"levelingcore:LevelingCore": "*"` 
 
 ```json
 {
+    // rest of manifest.json
     "Dependencies": {
         "levelingcore:LevelingCore": "*"
     },
     "OptionalDependencies": {
         "levelingcore:LevelingCore": "*"
     },
+    // rest of manifest.json
 }
 ```
 
