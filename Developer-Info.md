@@ -46,19 +46,17 @@ Below are some common operations you can perform using the LevelService.
 
 #### Getting Player Level and XP
 ```java
-UUID playerId = player.getUniqueId();
-
 LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
-    int level = levelService.getLevel(playerId);
-    long xp = levelService.getXp(playerId);
+    int level = levelService.getLevel(playerUUID);
+    long xp = levelService.getXp(playerUUID);
 });
 ```
 
 #### Adding or Removing XP
 ```java
 LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
-    levelService.addXp(playerId, 250);
-    levelService.removeXp(playerId, 100);
+    levelService.addXp(playerUUID, 250);
+    levelService.removeXp(playerUUID, 100);
 });
 ```
 
@@ -69,8 +67,8 @@ XP changes automatically trigger:
 #### Setting XP or Level Directly
 ```java
 LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
-    levelService.setXp(playerId, 5000);
-    levelService.setLevel(playerId, 10);
+    levelService.setXp(playerUUID, 5000);
+    levelService.setLevel(playerUUID, 10);
 });
 ```
 > ⚠️ Levels are clamped to a minimum of 1.
@@ -78,8 +76,8 @@ LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
 #### Adding or Removing Levels
 ```java
 LevelingCoreApi.getLevelServiceIfPresent().ifPresent(levelService -> {
-    levelService.addLevel(playerId, 2);
-    levelService.removeLevel(playerId, 1);
+    levelService.addLevel(playerUUID, 2);
+    levelService.removeLevel(playerUUID, 1);
 });
 ```
 
@@ -88,22 +86,22 @@ You can register listeners to react to player progression events.
 
 #### Level Up /Down Listeners
 ```java
-levelService.registerLevelUpListener((playerId, newLevel) -> {
+levelService.registerLevelUpListener((playerUUID, newLevel) -> {
     // Handle level up
 });
 
-levelService.registerLevelDownListener((playerId, newLevel) -> {
+levelService.registerLevelDownListener((playerUUID, newLevel) -> {
     // Handle level down
 });
 ```
 
 #### XP Gain / Loss Listeners
 ```java
-levelService.registerXpGainListener((playerId, amount) -> {
+levelService.registerXpGainListener((playerUUID, amount) -> {
     // Handle XP gain
 });
 
-levelService.registerXpLossListener((playerId, amount) -> {
+levelService.registerXpLossListener((playerUUID, amount) -> {
     // Handle XP loss
 });
 ```
