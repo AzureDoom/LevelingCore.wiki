@@ -210,6 +210,14 @@ When enabled, XP gain is determined entirely by xpmapping.csv, rather than healt
 
 ---
 
+### `EnableLevelUpRewardsConfig` (boolean)
+
+**Default:** false
+
+When enabled, level up rewards will be granted. These are configured by following the [Level Reward Mapping](https://github.com/AzureDoom/LevelingCore/wiki/Level-Reward-Mapping)
+
+---
+
 ## Example Config Snippet
 
 ```json
@@ -233,6 +241,7 @@ When enabled, XP gain is determined entirely by xpmapping.csv, rather than healt
   "EnableStatHealing": true,
   "LevelUpSound": "SFX_Divine_Respawn",
   "LevelDownSound": "SFX_Divine_Respawn",
-  "UseConfigXPMappingsInsteadOfHealthDefaults": true
+  "UseConfigXPMappingsInsteadOfHealthDefaults": true,
+  "EnableLevelUpRewardsConfig": false
 }
 ```
