@@ -84,31 +84,129 @@ Sets the minimum level required for level-down to occur **when** `EnableLevelDow
 
 ---
 
-## Default Values Summary
+### `EnableLevelChatMsgs` (boolean)
 
-| Key | Type | Default |
-|---|---|---|
-| `EnableXPLossOnDeath` | boolean | `false` |
-| `XPLossPercentage` | double | `0.1` |
-| `EnableDefaultXPGainSystem` | boolean | `true` |
-| `DefaultXPGainPercentage` | double | `0.5` |
-| `EnableLevelDownOnDeath` | boolean | `false` |
-| `EnableAllLevelsLostOnDeath` | boolean | `false` |
-| `MinLevelForLevelDown` | int | `65` |
+**Default:** false
+
+When enabled, players will receive chat messages when they gain or lose levels.
 
 ---
 
-## Related Getters
+### `EnableXPChatMsgs` (boolean)
 
-These are the primary accessors exposed by `GUIConfig`:
+**Default:** true
 
-- `isEnableXPLossOnDeath()`
-- `getXpLossPercentage()`
-- `isEnableDefaultXPGainSystem()`
-- `getDefaultXPGainPercentage()`
-- `isEnableLevelDownOnDeath()`
-- `isEnableAllLevelsLostOnDeath()`
-- `getMinLevelForLevelDown()`
+When enabled, players will receive chat messages when XP is gained or lost.
+
+---
+
+### `EnableLevelAndXPTitles` (boolean)
+
+**Default:** true
+
+When enabled, title popups are shown for level and XP changes.
+
+---
+
+### `EnableSimplePartyXPShareCompat` (boolean)
+
+**Default:** true
+
+Enables compatibility with [Simple Party](https://www.curseforge.com/hytale/mods/simpleparty) where party members share XP gain.
+
+---
+
+### `ShowXPAmountInHUD` (boolean)
+
+**Default:** true
+
+When enabled, the current XP amount is displayed in the player HUD.
+
+---
+
+### `EnableStatLeveling` (boolean)
+
+**Default:** true
+
+When enabled, player stats scale with level.
+
+> ⚠️ Disabling this prevents multiplier below from being used.
+
+---
+
+### `HealthLevelUpMultiplier` (double)
+
+**Default:** 1.2
+
+Multiplier applied to health increases on level-up.
+
+Example
+
+1.2 = increase health by 20% per level
+
+---
+
+### `StaminaLevelUpMultiplier` (double)
+
+**Default:** 0.35
+
+Multiplier applied to stamina increases on level-up.
+
+Example
+
+0.35 = increase stamina by 35% of the base value per level
+
+---
+
+### `ManaLevelUpMultiplier` (double)
+
+**Default:** 0.6
+
+Multiplier applied to mana increases on level-up.
+
+Example
+
+0.6 = increase mana by 60% of the base value per level
+
+---
+
+### `EnableStatHealing` (boolean)
+
+**Default:** true
+
+When enabled, leveling up will heal affected stats (health, stamina, mana).
+
+---
+
+### `LevelUpSound` (string)
+
+**Default:** "SFX_Divine_Respawn"
+
+Sound event played when a player levels up.
+
+> ⚠️ Must match a valid sound event ID.
+> ⚠️ If invalid or empty, no sound will be played.
+
+---
+
+### `LevelDownSound` (string)
+
+**Default:** "SFX_Divine_Respawn"
+
+Sound event played when a player levels down.
+
+> ⚠️ Must match a valid sound event ID.
+> ⚠️ If invalid or empty, no sound will be played.
+
+---
+
+### `UseConfigXPMappingsInsteadOfHealthDefaults` (boolean)
+
+**Default:** true
+
+When enabled, XP gain is determined entirely by xpmapping.csv, rather than health-based XP defaults.
+
+> ⚠️ As of January 18, 2026, all default NPCs are included in xpmapping.csv, so health-based XP will not be used unless this is disabled or explicitly configured elsewhere.
 
 ---
 
@@ -122,6 +220,19 @@ These are the primary accessors exposed by `GUIConfig`:
   "EnableDefaultXPGainSystem": true,
   "EnableLevelDownOnDeath": false,
   "EnableAllLevelsLostOnDeath": false,
-  "MinLevelForLevelDown": 65
+  "MinLevelForLevelDown": 65,
+  "EnableLevelChatMsgs": false,
+  "EnableXPChatMsgs": true,
+  "EnableLevelAndXPTitles": true,
+  "EnableSimplePartyXPShareCompat": true,
+  "ShowXPAmountInHUD": true,
+  "EnableStatLeveling": true,
+  "HealthLevelUpMultiplier": 1.2000000476837158,
+  "StaminaLevelUpMultiplier": 0.3499999940395355,
+  "ManaLevelUpMultiplier": 0.6000000238418579,
+  "EnableStatHealing": true,
+  "LevelUpSound": "SFX_Divine_Respawn",
+  "LevelDownSound": "SFX_Divine_Respawn",
+  "UseConfigXPMappingsInsteadOfHealthDefaults": true
 }
 ```
