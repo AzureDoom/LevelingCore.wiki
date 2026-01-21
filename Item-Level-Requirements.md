@@ -1,5 +1,4 @@
-This file controls **which items players are allowed to use or equip based on their level**.  
-Unlike level rewards, **no items are granted automatically** when a player levels up.
+This file controls **which items players are allowed to use or equip based on their level**.
 
 This system is typically used to **gate stronger equipment behind progression** while still allowing items to be crafted, looted, or traded normally.
 
