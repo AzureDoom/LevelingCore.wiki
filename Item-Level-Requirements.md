@@ -1,5 +1,3 @@
-![alt](https://www.seekpng.com/png/full/990-9902766_keep-calm-its-not-over-yet-poster-not.png)
-
 This file controls **which items players are allowed to use or equip based on their level**.  
 Unlike level rewards, **no items are granted automatically** when a player levels up.
 
