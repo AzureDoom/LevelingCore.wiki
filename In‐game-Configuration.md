@@ -151,7 +151,7 @@ Example
 **Default:** 0.35
 
 Multiplier applied to stamina increases on level-up.
-
+integer
 Example
 
 0.35 = increase stamina by 35% of the base value per level
@@ -218,6 +218,22 @@ When enabled, level up rewards will be granted. These are configured by followin
 
 ---
 
+### `DisableStatPointGainOnLevelUp` (boolean)
+
+**Default:** false
+
+When enabled, level up stats will not be granted.
+
+---
+
+### `StatsPerLevel` (integer)
+
+**Default:** 5
+
+The amount of stat points to grant on level up.
+
+---
+
 ## Example Config Snippet
 
 ```json
@@ -242,6 +258,8 @@ When enabled, level up rewards will be granted. These are configured by followin
   "LevelUpSound": "SFX_Divine_Respawn",
   "LevelDownSound": "SFX_Divine_Respawn",
   "UseConfigXPMappingsInsteadOfHealthDefaults": true,
-  "EnableLevelUpRewardsConfig": false
+  "EnableLevelUpRewardsConfig": false,
+  "DisableStatPointGainOnLevelUp": false,
+  "StatsPerLevel": 5
 }
 ```
