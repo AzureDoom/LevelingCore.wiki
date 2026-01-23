@@ -260,6 +260,18 @@ The amount of stat points to grant on level up.
   "UseConfigXPMappingsInsteadOfHealthDefaults": true,
   "EnableLevelUpRewardsConfig": false,
   "DisableStatPointGainOnLevelUp": false,
-  "StatsPerLevel": 5
+  "StatsPerLevel": 5,
+  "UseStatsPerLevelMapping": false,
+  "StrStatMultiplier": 0.10000000149011612,
+  "PerStatMultiplier": 0.10000000149011612,
+  "VitStatMultiplier": 2.0,
+  "AgiStatMultiplier": 0.25,
+  "IntStatMultiplier": 2.0,
+  "EnablePartyProXPShareCompat": true,
+  "EnablePartyPluginXPShareCompat": true,
+  "LevelMode": "NEARBY_PLAYERS_MEAN",
+  "MobHealthMultiplier": 2.0999999046325684,
+  "MobDamageMultiplier": 0.5,
+  "MobRangeDamageMultiplier": 0.30000001192092896
 }
 ```
