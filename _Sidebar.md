@@ -13,6 +13,9 @@
 - [[Item Level Requirements]]
 - [[XP Mapping Configuration]]
 - [[Level Reward Mapping]]
+- **Mob Leveling**
+  - [[Mob Leveling Overview]]
+  - [[Mob Leveling Modes]]
 
 ## 🛠 Developer
 - [[Developer Info]]
