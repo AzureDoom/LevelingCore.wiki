@@ -11,7 +11,7 @@
 
 ## 🎮 Gameplay & Progression
 - [[Item Level Requirements]]
-- [[XP Mapping Configuration]]
+- [[Entity XP Mapping]]
 - [[Level Reward Mapping]]
 - **Mob Leveling**
   - [[Mob Leveling Overview]]
