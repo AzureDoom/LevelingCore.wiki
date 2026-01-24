@@ -31,5 +31,5 @@ This guide explains how to install the mod for both **dedicated servers** and **
 ## Notes
 
 - Always use the **latest compatible version** of the mod for your game.
-- Stop the game or server before changing configuration values.
+- Stop the singleplayer world or server before changing configuration values.
 
