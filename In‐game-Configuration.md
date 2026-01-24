@@ -230,7 +230,110 @@ When enabled, level up stats will not be granted.
 
 **Default:** 5
 
-The amount of stat points to grant on level up.
+The amount of stat points to grant on level up if not using the `UseStatsPerLevelMapping` config.
+
+---
+
+### `UseStatsPerLevelMapping` (boolean)
+
+**Default:** false
+
+Whether to use a custom mapping to determine stat points granted per level instead of a flat value.
+
+---
+
+### `StrStatMultiplier` (float)
+
+**Default:** 0.1
+
+Multiplier applied to Strength-based effects such as Melee weapon damage.
+
+---
+
+### `PerStatMultiplier` (float)
+
+**Default:** 0.1
+
+Multiplier applied to Perception-based effects such has Range weapon damage.
+
+---
+
+### `VitStatMultiplier` (float)
+
+**Default:** 2.0
+
+Multiplier applied to Vitality-based effects, such as health scaling.
+
+---
+
+### `AgiStatMultiplier` (float)
+
+**Default:** 0.25
+
+Multiplier applied to Agility-based effects, such as stamina.
+
+---
+
+### `IntStatMultiplier` (float)
+
+**Default:** 2.0
+
+Multiplier applied to Intelligence-based effects, such as incrased mana.
+
+---
+
+### `EnablePartyProXPShareCompat` (boolean)
+
+**Default:** true
+
+Enables compatibility with [Party Pro](https://www.curseforge.com/hytale/mods/partypro) plugin for party experience sharing.
+
+---
+
+### `EnablePartyPluginXPShareCompat` (boolean)
+
+**Default:** true
+
+Enables compatibility with the [Party Plugin](https://www.curseforge.com/hytale/mods/party-info) for party experience sharing.
+
+---
+
+### `LevelMode` (string)
+
+**Default:** NEARBY_PLAYERS_MEAN
+
+**Possible options:**
+- `NEARBY_PLAYERS_MEAN` 
+- `BIOME`
+- `INSTANCE`
+- `ZONE`
+- `SPAWN_ONLY`
+
+Determines how player level is calculated, based on nearby players.
+
+---
+
+### `MobHealthMultiplier` (float)
+
+**Default:** 2.1
+
+Multiplier applied to mob health values based on level.
+
+---
+
+### `MobDamageMultiplier` (float)
+
+**Default:** 0.5
+
+Multiplier applied to mob damage output based on level.
+
+---
+
+### `MobRangeDamageMultiplier` (float)
+
+**Default:** 0.3
+
+Multiplier applied specifically to ranged mob damage.
 
 ---
 
