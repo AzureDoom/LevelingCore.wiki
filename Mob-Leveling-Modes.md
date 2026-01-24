@@ -56,6 +56,12 @@ Mob level is determined by the biome they are currently in.
 mods/levelingcore_LevelingCore/data/config/mobbiomemapping.csv
 ```
 
+**Config Example:**
+```csv
+biome,lvl
+River_Plains_Smooth,5
+```
+
 ---
 
 ## ZONE
@@ -75,6 +81,12 @@ Mob level is based on the current world zone.
 **Config Location:**
 ```
 mods/levelingcore_LevelingCore/data/config/mobinstancemapping.csv
+```
+
+**Config Example:**
+```csv
+zone,lvl
+Emerald_Wilds,5
 ```
 
 ---
@@ -98,6 +110,12 @@ Mob level is based on the current world instance.
 **Config Location:**
 ```
 mods/levelingcore_LevelingCore/data/config/mobzonemapping.csv
+```
+
+**Config Example:**
+```csv
+instance,lvl
+default,5
 ```
 
 ---
