@@ -51,6 +51,11 @@ Mob level is determined by the biome they are currently in.
 - Thematic biome difficulty
 - Progressive exploration
 
+**Config Location:**
+```
+mods/levelingcore_LevelingCore/data/config/mobbiomemapping.csv
+```
+
 ---
 
 ## ZONE
@@ -66,6 +71,11 @@ Mob level is based on the current world zone.
 **Use Cases:**
 - MMO-style regions
 - Structured progression maps
+
+**Config Location:**
+```
+mods/levelingcore_LevelingCore/data/config/mobinstancemapping.csv
+```
 
 ---
 
@@ -84,6 +94,11 @@ Mob level is based on the current world instance.
 - Dungeons
 - Raids
 - Scaled private instances
+
+**Config Location:**
+```
+mods/levelingcore_LevelingCore/data/config/mobzonemapping.csv
+```
 
 ---
 
