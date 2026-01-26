@@ -337,6 +337,13 @@ Multiplier applied specifically to ranged mob damage.
 
 ---
 
+### `EnableItemLevelRestriction` (boolean)
+**Default:** `false`
+
+When enabled, the [Item Level Requirements](https://github.com/AzureDoom/LevelingCore/wiki/Item-Level-Requirements) system is used.
+
+---
+
 ## Example Config Snippet
 
 ```json
@@ -375,6 +382,7 @@ Multiplier applied specifically to ranged mob damage.
   "LevelMode": "NEARBY_PLAYERS_MEAN",
   "MobHealthMultiplier": 2.0999999046325684,
   "MobDamageMultiplier": 0.5,
-  "MobRangeDamageMultiplier": 0.30000001192092896
+  "MobRangeDamageMultiplier": 0.30000001192092896,
+  "EnableItemLevelRestriction": false
 }
 ```
