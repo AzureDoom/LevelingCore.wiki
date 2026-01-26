@@ -2,7 +2,7 @@ This file controls **which items players are allowed to use or equip based on th
 
 This system is typically used to **gate stronger equipment behind progression** while still allowing items to be crafted, looted, or traded normally.
 
-Requires that [enableitemlevelrestriction configuration](https://github.com/AzureDoom/LevelingCore/wiki/In%E2%80%90game-Configuration#enableitemlevelrestriction-boolean) be true to work.
+This is default off and changed in the main config at `/mods/levelingcore_LevelingCore/levelingcore.json` by changing `EnableItemLevelRestriction` to true.
 
 ---
 
