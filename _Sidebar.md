@@ -10,6 +10,7 @@
 - [[In‐game Configuration]]
 
 ## 🎮 Gameplay & Progression
+- [[Player Stats]]
 - [[Item Level Requirements]]
 - [[Entity XP Mapping]]
 - [[Level Reward Mapping]]
