@@ -21,7 +21,7 @@ stamina, mana, and combat damage.
 
 A player can spend Ability Points by using the command `/showstats TheirPlayerName`
 
-<img width="347" height="349" alt="image" src="https://github.com/user-attachments/assets/e96caae2-07e0-4366-8361-f2fda287cd8b" />
+<img width="843" height="657" alt="image" src="https://github.com/user-attachments/assets/b17bf436-ed25-4e5b-8f15-2b292558d17b" />
 
 ## Resetting Ability Points
 
