@@ -17,6 +17,7 @@
 - **Mob Leveling**
   - [[Mob Leveling Overview]]
   - [[Mob Leveling Modes]]
+- [[Commands & Permissons]]
 
 ## 🛠 Developer
 - [[Developer Info]]
