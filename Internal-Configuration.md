@@ -1,6 +1,6 @@
 # Configuration File Location
 
-LevelingCore’s configuration file is stored in the following location: `/mods/levelingcore_LevelingCore/data/config/levelingcore.yml`
+LevelingCore’s configuration file is stored in the following location: `/mods/com.azuredoom_levelingcore/data/config/levelingcore.yml`
 
 ### Important Notes
 
@@ -15,7 +15,7 @@ The `database` section controls how LevelingCore stores player data such as UUID
 
 | Database | Example JDBC URLs |
 |---------|------------------|
-| **H2 (file)** | `jdbc:h2:file:./mods/levelingcore_LevelingCore/data/levelingcore;MODE=PostgreSQL` |
+| **H2 (file)** | `jdbc:h2:file:./mods/com.azuredoom_levelingcore/data/levelingcore;MODE=PostgreSQL` |
 | **MySQL** | `jdbc:mysql://host:port/dbname`<br>`jdbc:mysql://host:port/dbname?user=dbuser&password=dbpass` |
 | **MariaDB** | `jdbc:mariadb://host:port/dbname`<br>`jdbc:mariadb://host:port/dbname?user=dbuser&password=dbpass` |
 | **PostgreSQL** | `jdbc:postgresql://host:port/dbname`<br>`jdbc:postgresql://host:port/dbname?user=dbuser&password=dbpass` |
@@ -28,7 +28,7 @@ The `database` section controls how LevelingCore stores player data such as UUID
 
 ```yaml
 database:
-  jdbcUrl: "jdbc:h2:file:./data/plugins/levelingcore/levelingcore;MODE=PostgreSQL"
+  jdbcUrl: "jdbc:h2:file:./data/plugins/com.azuredoom_levelingcore/levelingcore;MODE=PostgreSQL"
   username: ""
   password: ""
   maxPoolSize: 10
