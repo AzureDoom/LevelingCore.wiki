@@ -92,27 +92,11 @@ When enabled, players will receive chat messages when they gain or lose levels.
 
 ---
 
-### `EnableXPChatMsgs` (boolean)
-
-**Default:** true
-
-When enabled, players will receive chat messages when XP is gained or lost.
-
----
-
 ### `EnableLevelAndXPTitles` (boolean)
 
 **Default:** true
 
 When enabled, title popups are shown for level and XP changes.
-
----
-
-### `EnableSimplePartyXPShareCompat` (boolean)
-
-**Default:** true
-
-Enables compatibility with [Simple Party](https://www.curseforge.com/hytale/mods/simpleparty) where party members share XP gain.
 
 ---
 
@@ -344,6 +328,48 @@ When enabled, the [Item Level Requirements](https://github.com/AzureDoom/Levelin
 
 ---
 
+### `EnableXPBarUI` (boolean)
+**Default:** `false`
+
+When enabled, the XP bar on the HUD is shown.
+
+---
+
+### `ShowPlayerLvls` (boolean)
+**Default:** `false`
+
+When enabled, player levels are shown in the player nameplate.
+
+---
+
+### `ShowMobLvls` (boolean)
+**Default:** `false`
+
+When enabled, mob levels are shown in the player nameplate. When false, will remove any mob levels in nameplates. 
+
+---
+
+### `MobLevelMultiplier` (double)
+**Default:** `0.35`
+
+Controls how strongly a mob’s level scales the amount of XP it rewards.
+
+When calculating XP, the base XP value (derived either from the mob’s max health or from configured XP mappings) is multiplied by a level-based scaling factor:
+```
+levelScale = mobLevel ^ MobLevelMultiplier
+xp = baseXP * levelScale
+```
+
+- Lower values (e.g. 0.1) result in gentle XP scaling per level
+
+- Higher values (e.g. 1.0) cause XP to scale much more aggressively with mob level
+
+- A value of 0 effectively disables level-based XP scaling
+
+This allows fine-tuning how rewarding higher-level mobs are without changing base XP values.
+
+---
+
 ## Example Config Snippet
 
 ```json
@@ -356,14 +382,13 @@ When enabled, the [Item Level Requirements](https://github.com/AzureDoom/Levelin
   "EnableAllLevelsLostOnDeath": false,
   "MinLevelForLevelDown": 65,
   "EnableLevelChatMsgs": false,
-  "EnableXPChatMsgs": true,
+  "DisableXPGainNotification": false,
   "EnableLevelAndXPTitles": true,
-  "EnableSimplePartyXPShareCompat": true,
-  "ShowXPAmountInHUD": true,
+  "ShowXPAmountInHUD": false,
   "EnableStatLeveling": true,
-  "HealthLevelUpMultiplier": 1.2000000476837158,
-  "StaminaLevelUpMultiplier": 0.3499999940395355,
-  "ManaLevelUpMultiplier": 0.6000000238418579,
+  "HealthLevelUpMultiplier": 2.200000047683716,
+  "StaminaLevelUpMultiplier": 1.350000023841858,
+  "ManaLevelUpMultiplier": 1.600000023841858,
   "EnableStatHealing": true,
   "LevelUpSound": "SFX_Divine_Respawn",
   "LevelDownSound": "SFX_Divine_Respawn",
@@ -377,12 +402,22 @@ When enabled, the [Item Level Requirements](https://github.com/AzureDoom/Levelin
   "VitStatMultiplier": 2.0,
   "AgiStatMultiplier": 0.25,
   "IntStatMultiplier": 2.0,
+  "ConStatMultiplier": 0.800000011920929,
   "EnablePartyProXPShareCompat": true,
   "EnablePartyPluginXPShareCompat": true,
+  "EnablePartyXPSplit": false,
+  "PartyGroupXPMultiplier": 0.5,
+  "KillerGetsFullXp": true,
+  "EnablePartyXPDistanceCheck": false,
+  "PartyXPDistanceBlocks": -1.0,
   "LevelMode": "NEARBY_PLAYERS_MEAN",
   "MobHealthMultiplier": 2.0999999046325684,
-  "MobDamageMultiplier": 0.5,
+  "MobDamageMultiplier": 0.25,
   "MobRangeDamageMultiplier": 0.30000001192092896,
-  "EnableItemLevelRestriction": false
+  "EnableItemLevelRestriction": false,
+  "EnableXPBarUI": true,
+  "ShowPlayerLvls": true,
+  "ShowMobLvls": true,
+  "MobLevelMultiplier": 0.35
 }
 ```
