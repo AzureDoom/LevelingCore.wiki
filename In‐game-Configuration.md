@@ -1,3 +1,7 @@
+# Configuration File Location
+
+LevelingCore’s configuration file is stored in the following location: `/mods/com.azuredoom_levelingcore/levelingcore.json`
+
 ## Configuration Keys
 
 ### `EnableXPLossOnDeath` (boolean)
