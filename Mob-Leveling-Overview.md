@@ -7,7 +7,7 @@ When a mob is first encountered, it is given an initial **spawn level**. This le
 Key characteristics:
 
 - Mob levels are stored persistently per entity
-- Levels are recalculated at a fixed interval (every ~2 seconds)
+- Levels are recalculated at a fixed interval (every ~30 seconds)
 - Levels are clamped between **1** and the configured **maximum mob level**
 - Scaling is only re-applied when the mob's level actually changes
 
