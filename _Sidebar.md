@@ -21,4 +21,4 @@
 
 ## 🛠 Developer
 - [[Developer Info]]
-- [[Placeholder API]]
+- [[PlaceholderAPI Support]]
