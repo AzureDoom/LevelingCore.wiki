@@ -19,7 +19,19 @@ stamina, mana, and combat damage.
 
 ## Spending Ability Points
 
-A player can spend Ability Points by using the command `/showstats`
+A player can spend Ability Points by using the command `/showstats` or using the new Tome of Skills, which can be crafted like so:
+
+<img width="701" height="420" alt="image" src="https://github.com/user-attachments/assets/e6adfd1b-5338-443d-9683-2c5aebac6d5b" />
+
+| Ingredient        | Amount |
+|-------------------|--------|
+| Life Essence     | 5 |
+
+HyUI version:
+
+<img width="602" height="638" alt="image" src="https://github.com/user-attachments/assets/024896b5-cf46-45a4-a03e-fc65023db8cc" />
+
+No HyUI/Vanilla .UI:
 
 <img width="843" height="657" alt="image" src="https://github.com/user-attachments/assets/b17bf436-ed25-4e5b-8f15-2b292558d17b" />
 
