@@ -24,8 +24,8 @@ Replace `variable` with one of the supported identifiers listed below.
 
 | Placeholder | Description |
 |------------|-------------|
-| `%levelingcore_ability_points%` | Available ability points |
-| `%levelingcore_available_ability_points%` | Same as above (alias) |
+| `%levelingcore_ability_points%` | Total ability points |
+| `%levelingcore_available_ability_points%` | Available ability points |
 
 ### Player Stats
 
