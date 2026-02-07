@@ -43,7 +43,23 @@ Currently applied scaling:
     - `1 + (level - 1) * MobHealthMultiplier`
   - Applied as a max-health modifier
 
-Additional stat scaling may be layered on top depending on configuration.
+- **Damage Scaling**
+  - Damage is modified when an NPC mob damages a player.
+  - Two multipliers exist depending on the damage type:
+    - Melee: MobDamageMultiplier
+    - Projectile/Ranged: MobRangeDamageMultiplier
+  - Player mitigation via CON:
+    - CON reduces incoming damage by a flat multiplier:
+    - ConMultiplier = 1 - clamp(CON, 0, ∞) capped at ConStatMultiplier
+    - (In code: 1.0f - min(ConStatMultiplier, max(0, CON)))
+  - Mob level factor:
+    - The attacker mob’s level is fetched (or computed on spawn) and applied as a direct multiplier.
+    - Current behavior: damage scales linearly with level by multiplying by mobLevel directly (so level 1 = ×1, level 2 = ×2, etc.).
+  - Final formulas (current implementation):
+    - Projectile/Ranged:
+       - FinalDamage = BaseDamage * ConMultiplier * MobRangeDamageMultiplier * MobLevel
+    - Melee:
+       - FinalDamage = BaseDamage * ConMultiplier * MobDamageMultiplier * MobLevel
 
 ## Persistence & Performance
 
