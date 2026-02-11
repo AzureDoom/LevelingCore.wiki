@@ -317,11 +317,45 @@ Multiplier applied to mob damage output based on level.
 
 ---
 
+### `MobBaseDamage` (float)
+
+**Default:** 0.0
+
+Base melee damage scaling factor applied when a mob/NPC hits a player. This value is combined with the mob’s level and MobDamageMultiplier to produce a final melee damage multiplier.
+
+#### Formula (melee hits)
+When the hit is not detected as projectile/arrow:
+
+```java
+finalDamage = incomingDamage
+            * conDamageMultiplier(playerCon)
+            * (MobBaseDamage + (MobDamageMultiplier * mobLevel))
+
+```
+
+---
+
 ### `MobRangeDamageMultiplier` (float)
 
 **Default:** 0.3
 
 Multiplier applied specifically to ranged mob damage.
+
+---
+
+### `MobBaseRangeDamage` (float)
+
+**Default:** 0.0
+
+Base projectile/ranged damage scaling factor applied when a mob/NPC damages a player using a projectile (e.g., arrows or other projectile-based attacks). This value is combined with the mob’s level and MobRangeDamageMultiplier to produce the final ranged damage multiplier.
+
+#### Formula (projectile hits):
+```java
+finalDamage = incomingDamage
+            * conDamageMultiplier(playerCon)
+            * (MobBaseRangeDamage + (MobRangeDamageMultiplier * mobLevel))
+
+```
 
 ---
 
@@ -374,6 +408,23 @@ This allows fine-tuning how rewarding higher-level mobs are without changing bas
 
 ---
 
+### `MobNameplate` (string)
+**Default:** ` [Lvl {level}]`
+
+Controls the formatted suffix (or full template) appended to a mob’s name to display its level.
+
+This is a string template that supports placeholders and is applied when a mob has a level greater than 0.
+
+#### Placeholders:
+You may use the following placeholders inside the string:
+
+| Placeholder | Description |
+|-------------|-------------|
+| `{level}`   | The mob’s calculated level (integer) |
+| `{name}`    | The mob’s original display name |
+
+---
+
 ## Example Config Snippet
 
 ```json
@@ -417,11 +468,14 @@ This allows fine-tuning how rewarding higher-level mobs are without changing bas
   "LevelMode": "NEARBY_PLAYERS_MEAN",
   "MobHealthMultiplier": 2.0999999046325684,
   "MobDamageMultiplier": 0.25,
+  "MobBaseDamage": 0.0,
   "MobRangeDamageMultiplier": 0.30000001192092896,
+  "MobBaseRangeDamage": 0.0,
   "EnableItemLevelRestriction": false,
   "EnableXPBarUI": true,
   "ShowPlayerLvls": true,
   "ShowMobLvls": true,
-  "MobLevelMultiplier": 0.35
+  "MobLevelMultiplier": 0.35,
+  "MobNameplate": "{name} [Lvl. {level}]"
 }
 ```
