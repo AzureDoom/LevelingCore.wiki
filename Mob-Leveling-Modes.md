@@ -120,6 +120,43 @@ default,5
 
 ---
 
+## ENVIRONMENT
+
+**Description:**  
+Mob level is based on the mob’s current environment ID at its world position. The system reads the environment from the chunk the mob is in and maps it to a configured level value.
+
+**Behavior:**
+- Retrieves the mob’s world position
+- Determines the chunk at that position
+- Reads the environment ID from the chunk
+- Resolves the environment asset name from the registry
+- Defaults to level 1 if:
+  - The chunk does not exist
+  - The environment asset cannot be resolved
+  - No mapping exists for the environment name
+- Logs a warning when:
+  - The chunk is missing
+  - The environment asset is invalid or not found
+
+**Use Cases:**
+- Dungeons with fixed difficulty
+- Raid environments
+- Private or instanced content
+- Custom world regions with defined difficulty tiers
+
+**Config Location:**
+```
+mods/levelingcore_LevelingCore/data/config/defaultmobenvironmentmapping.csv
+```
+
+**Config Example:**
+```csv
+env,lvl
+env_zone1_plains,5
+```
+
+---
+
 ## Invalid or Unknown Modes
 
 If an invalid `LevelMode` value is provided:
