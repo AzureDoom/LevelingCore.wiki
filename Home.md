@@ -1,3 +1,5 @@
+![header](https://www.bisecthosting.com/images/CF/LEVELINGCORE/MP_LEVELINGCORE_Header.webp)
+
 # Welcome to the LevelingCore Wiki.
 
 This documentation covers configuration of LevelingCore, a flexible and scalable leveling system for Hytale servers.
