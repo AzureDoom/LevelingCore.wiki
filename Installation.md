@@ -10,7 +10,7 @@ This guide explains how to install the mod for both **dedicated servers** and **
 5. Start the server.
 6. Configure the mod using:
    - [Internal Configuration](https://github.com/AzureDoom/LevelingCore/wiki/Internal-Configuration) 
-   - [In‐game Configuration](https://github.com/AzureDoom/LevelingCore/wiki/In%E2%80%90game-Configuration)
+   - [Standard Configuration](https://github.com/AzureDoom/LevelingCore/wiki/Standard-Configuration)
 
 ## Singleplayer Installation
 
