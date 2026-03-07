@@ -2,13 +2,17 @@ This page explains how to include LevelingCore as a dependency in your Hytale pl
 
 # Adding the Maven Repository
 
-LevelingCore is hosted on the AzureDoom Maven repository.
-Add the following repository block to your build.gradle file:
+LevelingCore is hosted on the AzureDoom and HytaleModding Maven repositories.
+Add the following repositories block to your build.gradle file:
 ```gradle
 repositories {
     maven {
         name = "azuredoomMods"
         url = uri("https://maven.azuredoom.com/mods")
+    }
+    maven {
+        name = "hytalemoddingReleases"
+        url = uri("https://maven.hytalemodding.dev/releases")
     }
 }
 ```
