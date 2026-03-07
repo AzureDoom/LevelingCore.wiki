@@ -7,7 +7,7 @@
 
 ## ⚙️ Configuration
 - [[Internal Configuration]]
-- [[In‐game Configuration]]
+- [[Standard Configuration]]
 
 ## 🎮 Gameplay & Progression
 - [[Player Stats]]
