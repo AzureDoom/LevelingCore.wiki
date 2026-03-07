@@ -1,5 +1,5 @@
 
-This file controls **which items players receive when they reach specific levels**. This is default off and changed in the main config at `/mods/levelingcore_LevelingCore/levelingcore.json` by changing `EnableLevelUpRewardsConfig` to true.
+This file controls **which items players receive when they reach specific levels**. This is default off and changed in the main config at `/mods/com.azuredoom_levelingcore/levelingcore.json` by changing `EnableLevelUpRewardsConfig` to true.
 
 Each row in the CSV defines **one reward**. Multiple rewards can be assigned to the same level by adding multiple rows with the same `lvl` value.
 
@@ -8,7 +8,7 @@ Each row in the CSV defines **one reward**. Multiple rewards can be assigned to 
 ## File Location
 
 The file is automatically created on first startup if it does not exist:
-`/mods/levelingcore_LevelingCore/data/config/levelrewardmapping.csv`
+`/mods/com.azuredoom_levelingcore/data/config/levelrewardmapping.csv`
 
 If deleted, the file will be recreated with default values on the next launch.
 
