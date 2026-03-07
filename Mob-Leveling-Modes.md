@@ -53,7 +53,7 @@ Mob level is determined by the biome they are currently in.
 
 **Config Location:**
 ```
-mods/levelingcore_LevelingCore/data/config/mobbiomemapping.csv
+mods/com.azuredoom_levelingcore/data/config/mobbiomemapping.csv
 ```
 
 **Config Example:**
@@ -80,7 +80,7 @@ Mob level is based on the current world zone.
 
 **Config Location:**
 ```
-mods/levelingcore_LevelingCore/data/config/mobinstancemapping.csv
+mods/com.azuredoom_levelingcore/data/config/mobinstancemapping.csv
 ```
 
 **Config Example:**
@@ -109,7 +109,7 @@ Mob level is based on the current world instance.
 
 **Config Location:**
 ```
-mods/levelingcore_LevelingCore/data/config/mobzonemapping.csv
+mods/com.azuredoom_levelingcore/data/config/mobzonemapping.csv
 ```
 
 **Config Example:**
@@ -146,7 +146,7 @@ Mob level is based on the mob’s current environment ID at its world position. 
 
 **Config Location:**
 ```
-mods/levelingcore_LevelingCore/data/config/defaultmobenvironmentmapping.csv
+mods/com.azuredoom_levelingcore/data/config/defaultmobenvironmentmapping.csv
 ```
 
 **Config Example:**
