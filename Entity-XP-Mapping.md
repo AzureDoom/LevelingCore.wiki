@@ -3,7 +3,7 @@ This lets you override the default XP calculation for specific NPCs while leavin
 
 ## File Location
 ```
-/mods/levelingcore_LevelingCore/data/config/xpmapping.csv
+/mods/com.azuredoom_levelingcore/data/config/xpmapping.csv
 ```
 
 # File Format
