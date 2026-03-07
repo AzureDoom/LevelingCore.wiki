@@ -2,7 +2,7 @@ This file controls **which items players are allowed to use or equip based on th
 
 This system is typically used to **gate stronger equipment behind progression** while still allowing items to be crafted, looted, or traded normally.
 
-This is default off and changed in the main config at `/mods/levelingcore_LevelingCore/levelingcore.json` by changing `EnableItemLevelRestriction` to true.
+This is default off and changed in the main config at `/mods/com.azuredoom_levelingcore/levelingcore.json` by changing `EnableItemLevelRestriction` to true.
 
 ---
 
@@ -11,7 +11,7 @@ This is default off and changed in the main config at `/mods/levelingcore_Leveli
 The item level requirement file is automatically created on first startup if it does not exist:
 
 ```
-/mods/levelingcore_LevelingCore/data/config/itemlevelrequirements.csv
+/mods/com.azuredoom_levelingcore/data/config/itemlevelrequirements.csv
 ```
 
 If deleted, the file will be recreated with default values on the next launch.
