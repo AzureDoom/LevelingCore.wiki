@@ -97,3 +97,91 @@ Adds a specified number of stat value to a player.
 
 ### Permission
 `levelingcore.addstats`
+
+## `/addstats`
+Adds a specified number of stat value to a player.
+
+### Usage
+`/addstats player stat value`
+
+### Required Arguments
+`player` — The target player who will receive the stat points.
+
+`stat` — The stat to increase. Valid values:
+- `str` — Strength
+- `agi` — Agility
+- `per` — Perception
+- `vit` — Vitality
+- `int` — Intelligence
+- `con` — Constitution
+
+`value` — The number of stat points to add.
+
+### Permission
+`levelingcore.addstats`
+
+## `/addstats`
+Adds a specified number of stat value to a player.
+
+### Usage
+`/addstats player stat value`
+
+### Required Arguments
+`player` — The target player who will receive the stat points.
+
+`stat` — The stat to increase. Valid values:
+- `str` — Strength
+- `agi` — Agility
+- `per` — Perception
+- `vit` — Vitality
+- `int` — Intelligence
+- `con` — Constitution
+
+`value` — The number of stat points to add.
+
+### Permission
+`levelingcore.addstats`
+
+## `/removestats`
+Removes a specified number of stat value from a player.
+
+### Usage
+`/removestats player stat value`
+
+### Required Arguments
+`player` — The target player who will lose the stat points.
+
+`stat` — The stat to decrease. Valid values:
+- `str` — Strength
+- `agi` — Agility
+- `per` — Perception
+- `vit` — Vitality
+- `int` — Intelligence
+- `con` — Constitution
+
+`value` — The number of stat points to remove.
+
+### Permission
+`levelingcore.removestats`
+
+## `/setstats`
+Sets a specified number of stat value to a player.
+
+### Usage
+`/setstats player stat value`
+
+### Required Arguments
+`player` — The target player who will receive the stat points.
+
+`stat` — The stat to set. Valid values:
+- `str` — Strength
+- `agi` — Agility
+- `per` — Perception
+- `vit` — Vitality
+- `int` — Intelligence
+- `con` — Constitution
+
+`value` — The number of stat points to set.
+
+### Permission
+`levelingcore.setstats`
