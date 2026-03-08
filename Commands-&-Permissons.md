@@ -11,12 +11,12 @@ Opens the player stats GUI, allowing players to view their current leveling stat
 Sets a player’s level to an exact value. This directly overwrites the player’s current level.
 
 ### Usage
-`/setlevel <player> <level>`
+`/setlevel player level`
 
 ### Required Arguments
-`<player>` — Target player
+`player` — Target player
 
-`<level>` — Level to set the player to
+`level` — Level to set the player to
 
 ### Permission
 `levelingcore.setlevel`
@@ -28,9 +28,9 @@ Adds a specified number of levels to a player.
 `/addlevel <player> <level>`
 
 ### Required Arguments
-`<player>` — Target player
+`player` — Target player
 
-`<level>` — Number of levels to add
+`level` — Number of levels to add
 
 ### Permission
 `levelingcore.addlevel`
@@ -39,12 +39,12 @@ Adds a specified number of levels to a player.
 Removes a specified number of levels from a player.
 
 ### Usage
-`/removelevel <player> <level>`
+`/removelevel player level`
 
 ### Required Arguments
-`<player>` — Target player
+`player` — Target player
 
-`<level>` — Number of levels to remove
+`level` — Number of levels to remove
 
 ### Permission
 `levelingcore.removelevel`
@@ -53,12 +53,12 @@ Removes a specified number of levels from a player.
 Adds experience points (XP) to a player and recalculates their level accordingly.
 
 ### Usage
-`/addxp <player> <xpvalue>`
+`/addxp player xpvalue`
 
 ### Required Arguments
-`<player>` — Target player
+`player` — Target player
 
-`<xpvalue>` — Amount of XP to add
+`xpvalue` — Amount of XP to add
 
 ### Permission
 `levelingcore.addxp`
@@ -67,12 +67,11 @@ Adds experience points (XP) to a player and recalculates their level accordingly
 Removes experience points (XP) from a player and updates their level if necessary.
 
 ### Usage
-`/removexp <player> <xpvalue>`
+`/removexp player xpvalue`
 
 ### Required Arguments
-`<player>` — Target player
-
-`<xpvalue>` — Amount of XP to remove
+`player` — Target player
+`xpvalue` — Amount of XP to remove
 
 ### Permission
 `levelingcore.removexp`
@@ -81,12 +80,12 @@ Removes experience points (XP) from a player and updates their level if necessar
 Adds a specified number of stat value to a player.
 
 ### Usage
-`/addstats <player> <stat> <value>`
+`/addstats player stat value`
 
 ### Required Arguments
-`<player>` — The target player who will receive the stat points.
+`player` — The target player who will receive the stat points.
 
-`<stat>` — The stat to increase. Valid values:
+`stat` — The stat to increase. Valid values:
 - `str` — Strength
 - `agi` — Agility
 - `per` — Perception
@@ -94,7 +93,7 @@ Adds a specified number of stat value to a player.
 - `int` — Intelligence
 - `con` — Constitution
 
-`<value>` — The number of stat points to add.
+`value` — The number of stat points to add.
 
 ### Permission
 `levelingcore.addstats`
