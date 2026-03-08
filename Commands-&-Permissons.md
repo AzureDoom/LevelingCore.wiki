@@ -1,11 +1,17 @@
 ## `/showstats`
 Opens the player stats GUI, allowing players to view their current leveling stats. This command is only available if the leveling system is initialized and stat points are enabled in the configuration.
 
+### Usage
+`/showstats`
+
 ### Permission
 `levelingcore.showstats`
 
 ## `/setlevel`
 Sets a player’s level to an exact value. This directly overwrites the player’s current level.
+
+### Usage
+`/setlevel <player> <level>`
 
 ### Required Arguments
 `<player>` — Target player
@@ -18,6 +24,9 @@ Sets a player’s level to an exact value. This directly overwrites the player�
 ## `/addlevel`
 Adds a specified number of levels to a player.
 
+### Usage
+`/addlevel <player> <level>`
+
 ### Required Arguments
 `<player>` — Target player
 
@@ -28,6 +37,9 @@ Adds a specified number of levels to a player.
 
 ## `/removelevel`
 Removes a specified number of levels from a player.
+
+### Usage
+`/removelevel <player> <level>`
 
 ### Required Arguments
 `<player>` — Target player
@@ -40,6 +52,9 @@ Removes a specified number of levels from a player.
 ## `/addxp`
 Adds experience points (XP) to a player and recalculates their level accordingly.
 
+### Usage
+`/addxp <player> <xpvalue>`
+
 ### Required Arguments
 `<player>` — Target player
 
@@ -51,6 +66,9 @@ Adds experience points (XP) to a player and recalculates their level accordingly
 ## `/removexp`
 Removes experience points (XP) from a player and updates their level if necessary.
 
+### Usage
+`/removexp <player> <xpvalue>`
+
 ### Required Arguments
 `<player>` — Target player
 
@@ -58,3 +76,25 @@ Removes experience points (XP) from a player and updates their level if necessar
 
 ### Permission
 `levelingcore.removexp`
+
+## `/addstats`
+Adds a specified number of stat value to a player.
+
+### Usage
+`/addstats <player> <stat> <value>`
+
+### Required Arguments
+`<player>` — The target player who will receive the stat points.
+
+`<stat>` — The stat to increase. Valid values:
+- `str` — Strength
+- `agi` — Agility
+- `per` — Perception
+- `vit` — Vitality
+- `int` — Intelligence
+- `con` — Constitution
+
+`<value>` — The number of stat points to add.
+
+### Permission
+`levelingcore.addstats`
