@@ -303,7 +303,7 @@ Determines how player level is calculated, based on nearby players.
 
 ### `LevelVariance` (Integer)
 
-**Default:** 0
+**Default:** 5
 
 A randomization factor applied to an NPC's base level. This allows for natural level diversity within the same zone or spawn group, ensuring that not every mob of the same type has identical stats.
 
@@ -311,18 +311,19 @@ The variance is calculated uniquely for each NPC using its UUID as a seed, meani
 
 **Formula**
 
-The final level is determined by adding a random integer between 0 and the LevelVariance to the defined base level:
+The final level is determined by adding a random offset between **-LevelVariance and +LevelVariance** to the base level:
 ```
-FinalLevel=BaseLevel+Random(0,LevelVariance)
+FinalLevel = BaseLevel + Random(-LevelVariance, +LevelVariance)
 ```
+This means the NPC's level may spawn **below or above** the configured base level.
 
 **Examples**
 
 | Base Level | Level Variance | Possible Final Levels |
 | :--- | :--- | :--- |
 | 5 | 0 | 5 (No change) |
-| 5 | 2 | 5, 6, or 7 |
-| 5 | 5 | 5, 6, 7, 8, 9, or 10 |
+| 5 | 2 | 3, 4, 5, 6, or 7 |
+| 5 | 5 | 0–10 |
 
 > ⚠️ LevelVariance applies to all LevelModes except SPAWN_ONLY. If the variance is set to 0, NPCs will always spawn exactly at their assigned base level.
 
