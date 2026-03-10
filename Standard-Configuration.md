@@ -453,7 +453,7 @@ You may use the following placeholders inside the string:
 
 ---
 
-### `BlacklistedMobs` (List<String>)
+### `BlacklistedMobs` (List\<String\>)
 **Default:** See list below
 
 A list of entity IDs that should be ignored by the mob level system and nameplate system.
