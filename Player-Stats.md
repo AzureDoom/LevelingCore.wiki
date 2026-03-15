@@ -33,7 +33,7 @@ HyUI version:
 
 No HyUI/Vanilla .UI:
 
-<img width="843" height="657" alt="image" src="https://github.com/user-attachments/assets/b17bf436-ed25-4e5b-8f15-2b292558d17b" />
+<img width="579" height="618" alt="image" src="https://github.com/user-attachments/assets/704fce1f-694f-4887-bbbb-0d9946e56516" />
 
 ## Resetting Ability Points
 
