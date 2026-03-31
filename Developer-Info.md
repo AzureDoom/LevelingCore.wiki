@@ -128,3 +128,5 @@ levelService.registerXpLossListener((playerUUID, amount) -> {
 # Support
 
 If you encounter issues or have feature requests, please open an issue [here](https://github.com/AzureDoom/LevelingCore/issues).
+
+<img width="655" height="619" alt="image" src="https://github.com/user-attachments/assets/ee5594ab-6470-41f6-b1ed-38adbcb4e63e" />
